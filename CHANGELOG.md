@@ -1,5 +1,8 @@
 # Change Log
 
+## v4.3
+  - Ensure that MinGW uses the POSIX version of gcc (https://github.com/RebelToolbox/RebelBuildAction/pull/26)
+
 ## v4.2
   - Remove Linux' emscripten dependency (https://github.com/RebelToolbox/RebelBuildAction/pull/17)
 
